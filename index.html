@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Daniel Benítez · Social media, contenido y edición. Marketing digital, contado simple.">
+<meta property="og:title" content="Daniel Benítez · Social media">
+<meta property="og:description" content="Pienso el contenido, lo grabo y lo edito.">
+<meta property="og:image" content="img/daniel_sobre.jpg">
+<title>Daniel Benítez · Social media</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, calmo: una vidriera personal de noche
+   IDEA el puerto de noche de su paleta: oscuro, luces azules, un toque ladrillo
+   PICTURE su video de presentación grande arriba, después los trabajos como reels verticales
+   COLOUR fondo #0E1114, grafito #1D2227, hueso #ECE8E1, azul #7FA8DA, ladrillo #9C5B45
+   TYPE Instrument Serif Italic + Inter
+   LAYOUT laptop: título a la izquierda, video a la derecha; teléfono: título, video, botón */
+:root{color-scheme:dark;--bg:#0E1114;--card:#1D2227;--ink:#ECE8E1;--soft:#8A8F93;--blue:#7FA8DA;--brick:#9C5B45;--line:#2A3036}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+img{max-width:100%}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(48px,7vw,104px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+a{color:inherit}
+.serif{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.05;letter-spacing:-.01em;margin:0}
+h2{font-size:clamp(36px,5vw,56px);margin-bottom:12px}
+h2 em,h1 em{color:var(--blue)}
+.lead{color:var(--soft);font-size:17px;max-width:38em;margin:0 0 36px}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:14px max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.logo{font-family:"Instrument Serif",serif;font-style:italic;font-size:24px;text-decoration:none}
+.links{display:flex;gap:22px;font-size:14px;font-weight:500;flex-wrap:wrap}
+.links a{text-decoration:none;color:var(--soft)}.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--bg);font-weight:600;font-size:15px;padding:14px 22px;border-radius:999px;text-decoration:none;white-space:nowrap}
+.btn:hover{background:var(--blue)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.ghost:hover{border-color:var(--blue);color:var(--blue)}
+.hero .wrap{display:grid;gap:clamp(24px,3vw,40px);max-width:980px}
+.htext{text-align:center}
+.htext p{margin-inline:auto}
+.ctas.center{justify-content:center}
+.hero h1{font-size:clamp(48px,6.6vw,88px)}
+.hero p{font-size:18px;color:var(--soft);margin:18px auto 0;max-width:28em}
+.tag{display:inline-block;color:var(--brick);font-weight:600;font-size:14px;margin-bottom:18px}
+.video{border-radius:18px;overflow:hidden;background:var(--card);aspect-ratio:16/9;box-shadow:0 0 0 1px var(--line)}
+.video video{width:100%;height:100%;display:block;object-fit:cover}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:var(--card);border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.card h3{font-size:32px}
+.card .who{color:var(--soft);font-size:15px;margin:0}
+.card ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:15px}
+.card li{padding-left:22px;position:relative}
+.card li::before{content:"";position:absolute;left:0;top:.7em;width:10px;height:1px;background:var(--blue)}
+.card .foot{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.price{font-size:14px;color:var(--soft)}
+.card .foot a{color:var(--blue);font-weight:600;font-size:15px;text-decoration:none}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.plan{border:1px solid var(--line);border-radius:12px;padding:12px;font-size:14px}
+.plan b{display:block;font-weight:600;margin-bottom:4px}
+.plan span{color:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--line)}
+.step{padding:28px 24px 8px 0}
+.step .n{font-family:"Instrument Serif",serif;font-style:italic;font-size:64px;line-height:1;color:var(--blue)}
+.step h3{font-family:Inter,sans-serif;font-weight:600;font-size:18px;margin:14px 0 8px}
+.step p{color:var(--soft);font-size:15px;margin:0}
+.works{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.work{margin:0}
+.work .ph{aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:var(--card)}
+.work img{width:100%;height:100%;object-fit:cover;display:block}
+.work figcaption{padding-top:12px}
+.work b{display:block;font-weight:600}
+.work span{color:var(--soft);font-size:14px}
+.cases{display:grid;gap:20px}
+.case{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(20px,3vw,40px);background:var(--card);border-radius:18px;padding:clamp(16px,2.4vw,28px);align-items:start}
+.case .ph{aspect-ratio:9/16;border-radius:12px;overflow:hidden}
+.case .ph video{width:100%;height:100%;object-fit:cover;display:block}
+.pend{width:100%;height:100%;display:grid;place-items:center;text-align:center;padding:20px;color:var(--soft);border:1px dashed var(--line);border-radius:12px;font-size:14px}
+.case .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.case h3{font-size:clamp(34px,4vw,48px);margin-bottom:18px}
+.case .tag{margin-bottom:8px}
+.ruta{list-style:none;margin:0;padding:0;display:grid;gap:0;counter-reset:r}
+.ruta li{counter-increment:r;display:grid;grid-template-columns:48px minmax(0,1fr);column-gap:8px;padding:16px 0;border-top:1px solid var(--line)}
+.ruta li::before{content:counter(r);grid-row:span 2;font-family:"Instrument Serif",serif;font-style:italic;font-size:40px;line-height:1;color:var(--blue)}
+.ruta b{font-weight:600}
+.ruta p{margin:4px 0 0;color:var(--soft)}
+.mid{padding-block:clamp(36px,5vw,64px);border-block:1px solid var(--line);margin-bottom:clamp(48px,7vw,104px)}
+.mid .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.mid p{font-family:"Instrument Serif",serif;font-style:italic;font-size:clamp(28px,3.4vw,40px);margin:0;line-height:1.1}
+@media(max-width:700px){.case{grid-template-columns:1fr}.case .ph{aspect-ratio:4/5;max-height:420px}}
+.about .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center}
+.about img{width:100%;border-radius:18px;aspect-ratio:4/5;object-fit:cover;display:block}
+.about p{font-size:18px;max-width:34em}
+.faq{max-width:820px}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:500;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--blue);font-size:22px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--soft);margin:10px 0 0}
+.contact{background:var(--card)}
+.contact .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;flex-wrap:wrap}
+.contact h2{font-size:clamp(44px,6vw,80px);margin:0}
+.contact p{color:var(--soft);margin:12px 0 0}
+footer{padding:24px max(5vw,16px);color:var(--soft);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.note{font-size:13px;color:var(--soft);margin-top:18px}
+@media(max-width:900px){.cards{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.works{grid-template-columns:1fr 1fr}.about .wrap{grid-template-columns:1fr}.about img{max-width:360px}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.links{display:none}}
+@media(max-width:480px){.plans{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.step{padding-right:0}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#inicio">Daniel Benítez</a>
+  <div class="links"><a href="#servicios">Servicios</a><a href="#como">Así trabajo</a><a href="#trabajos">Trabajos</a><a href="#preguntas">Preguntas</a></div>
+  <a class="btn" href="#contacto">Escribime</a>
+</div></nav>
+
+<header class="band hero" id="inicio"><div class="wrap">
+  <div class="htext">
+    <span class="tag">Social media · Contenido · Edición</span>
+    <h1>Tu marca, contada simple <em>para que te elijan</em></h1>
+    <p>Pienso el contenido, lo grabo y lo edito. De la idea al posteo, todo en una misma mano.</p>
+  </div>
+  <div class="video"><video src="presentacion.mp4" poster="img/poster.jpg" controls playsinline preload="metadata"></video></div>
+  <div class="ctas center"><a class="btn" href="https://wa.me/qr/IHZ67IYEOWSEA1" target="_blank" rel="noopener">Escribime por WhatsApp</a><a class="btn ghost" href="#servicios">Ver servicios</a></div>
+</div></header>
+
+<section class="band" id="servicios"><div class="wrap">
+  <h2>¿En qué te <em>ayudo</em>?</h2>
+  <p class="lead">Tres formas de trabajar juntos. Si no sabés cuál es la tuya, escribime y lo vemos en una charla.</p>
+  <div class="cards">
+    <article class="card">
+      <h3>Arrancá tu marca personal</h3>
+      <p class="who">Para vos, si querés mostrar lo que hacés y no sabés por dónde empezar.</p>
+      <ul><li>De qué vas a hablar y cómo</li><li>Bio y perfil ordenados</li><li>Tu paleta y tus tipografías</li><li>10 ideas de contenido listas para grabar</li><li>Guía para grabar con el celu</li></ul>
+      <div class="foot"><span class="price">Consultar</span><a href="#contacto">Quiero arrancar</a></div>
+    </article>
+    <article class="card">
+      <h3>Diagnóstico de tu marca</h3>
+      <p class="who">Para marcas que ya publican y sienten que no les rinde.</p>
+      <ul><li>Revisión del perfil y del contenido</li><li>Qué dicen tus números</li><li>Qué hace bien tu competencia</li><li>Informe con qué cambiar primero</li><li>Videollamada para repasarlo juntos</li></ul>
+      <div class="foot"><span class="price">Consultar</span><a href="#contacto">Pedir diagnóstico</a></div>
+    </article>
+    <article class="card">
+      <h3>Community manager mensual</h3>
+      <p class="who">Para marcas que quieren delegar las redes en alguien que piense, grabe y edite.</p>
+      <div class="plans">
+        <div class="plan"><b>Base</b><span>Calendario, posteos y diseño, respuesta a mensajes, informe mensual</span></div>
+        <div class="plan"><b>Completo</b><span>Todo lo del Base más reels grabados y editados, e historias</span></div>
+      </div>
+      <div class="foot"><span class="price">Consultar</span><a href="#contacto">Ver planes</a></div>
+    </article>
+  </div>
+</div></section>
+
+<section class="band" id="como" style="padding-top:0"><div class="wrap">
+  <h2>Así <em>trabajo</em></h2>
+  <p class="lead">Lo mismo para una marca personal que para una marca grande: primero entender, después crear.</p>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><h3>Investigo</h3><p>Tu marca, tu público y lo que está haciendo tu rubro.</p></div>
+    <div class="step"><div class="n">2</div><h3>Ideo</h3><p>Qué contar y cómo contarlo, con ideas que no sean solo posteos.</p></div>
+    <div class="step"><div class="n">3</div><h3>Produzco</h3><p>Guion, grabación y edición. Todo sale de una misma mano.</p></div>
+    <div class="step"><div class="n">4</div><h3>Optimizo</h3><p>Miro qué funcionó y ajusto lo que sigue.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="trabajos" style="padding-top:0"><div class="wrap">
+  <h2>Algunos <em>recorridos</em></h2>
+  <p class="lead">Dos marcas, dos historias. Mirá cómo quedó el contenido.</p>
+  <div class="cases">
+    <article class="case">
+      <div class="ph"><video src="video/clubbasico.mp4" poster="img/clubbasico_poster.jpg" autoplay muted loop playsinline aria-label="Fragmento de un reel de Club Básico"></video></div>
+      <div class="ctext">
+        <span class="tag">Edición de contenido</span>
+        <h3>Club Básico</h3>
+        <ol class="ruta">
+          <li><b>Punto de partida</b><p>Una marca de básicos para hombre que ya publicaba contenido y necesitaba que sus videos se vean y retengan mejor.</p></li>
+          <li><b>Qué hice</b><p>Edito sus reels: ritmo, cortes, subtítulos y ganchos pensados para que se miren hasta el final.</p></li>
+          <li><b>Hoy</b><p>Sigo formando parte de la creación de contenido de la marca.</p></li>
+        </ol>
+      </div>
+    </article>
+    <article class="case">
+      <div class="ph"><video src="video/gabi.mp4" poster="img/gabi_poster.jpg" autoplay muted loop playsinline aria-label="Fragmento de un reel del Dr. Gabi Cejas"></video></div>
+      <div class="ctext">
+        <span class="tag">Marca personal · Médico familiar</span>
+        <h3>Dr. Gabi Cejas</h3>
+        <ol class="ruta">
+          <li><b>Punto de partida</b><p>Un médico familiar que quería mostrarse en redes y acercar la salud a la gente de forma simple, sin saber por dónde arrancar.</p></li>
+          <li><b>Qué hice</b><p>Lo acompañamos en todo: planificación, ideas, guiones, fotos, grabación y edición.</p></li>
+          <li><b>Hoy</b><p>Tiene una marca personal con identidad propia y contenido constante.</p></li>
+        </ol>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<section class="band mid"><div class="wrap">
+  <p>¿Querés que tu marca sea el próximo recorrido?</p>
+  <a class="btn" href="https://wa.me/qr/IHZ67IYEOWSEA1" target="_blank" rel="noopener">Escribime por WhatsApp</a>
+</div></section>
+
+<section class="band about" style="padding-top:0"><div class="wrap">
+  <img src="img/daniel_sobre.jpg" alt="Daniel Benítez">
+  <div>
+    <h2>Hola, soy <em>Daniel</em></h2>
+    <p>Soy community manager y estudio Marketing Digital. Me gusta contar marcas de forma simple, con ideas y no solo con posteos. Hago fotos, grabo y edito, así que lo que pensamos juntos sale tal cual lo imaginamos.</p>
+  </div>
+</div></section>
+
+<section class="band" id="preguntas" style="padding-top:0"><div class="wrap faq">
+  <h2>Preguntas <em>frecuentes</em></h2>
+  <details><summary>¿Cuánto cuesta?</summary><p>Depende de lo que necesites: cantidad de contenido, días de grabación y qué servicio elegís. Escribime por WhatsApp, charlamos y te paso una propuesta con precio antes de arrancar.</p></details>
+  <details><summary>¿Tengo que aparecer en los videos?</summary><p>No es obligatorio, pero ayuda mucho. Si te da vergüenza la cámara, te acompaño: guion, cómo pararte y cómo hablar.</p></details>
+  <details><summary>¿Cuánto tiempo me lleva a mí por semana?</summary><p>Poco. Lo justo para pasarme info de tu marca, grabar si hace falta y darme tu ok. El resto lo hago yo.</p></details>
+  <details><summary>¿Trabajás con cualquier rubro?</summary><p>Sí. Primero hablamos para ver si lo que necesitás es algo en lo que te puedo ayudar de verdad.</p></details>
+  <details><summary>¿Cuánto tarda el diagnóstico?</summary><p>Alrededor de una semana desde que me pasás los accesos, con la videollamada incluida.</p></details>
+  <details><summary>¿Trabajás a distancia?</summary><p>Sí, todo se puede hacer online. Si estás cerca y hace falta grabar, lo coordinamos.</p></details>
+  </div></section>
+
+<section class="band contact" id="contacto"><div class="wrap">
+  <div>
+    <h2>Hablemos de <em>tu marca</em></h2>
+    <p>Contame qué tenés en mente y te respondo en el día.</p>
+  </div>
+  <div class="ctas">
+    <a class="btn" href="https://wa.me/qr/IHZ67IYEOWSEA1" target="_blank" rel="noopener">WhatsApp</a>
+    <a class="btn ghost" href="https://instagram.com/danielbenitezgon" target="_blank" rel="noopener">@danielbenitezgon</a>
+  </div>
+</div></section>
+
+<footer><span>Daniel Benítez · Marketing digital, contado simple</span><span>Borrador: servicios y tiempos a confirmar</span></footer>
+
+</body>
+</html>
